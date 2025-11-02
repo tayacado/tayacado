@@ -1,0 +1,1 @@
+export default function Dashboard(){return <main style={{padding:24}}><h1>Admin Dashboard</h1><p>Prototype dashboard.</p></main>}
